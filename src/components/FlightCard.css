@@ -1,0 +1,19 @@
+.flight-section {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(128, 128, 128, 0.522);
+  border-radius: 5px;
+  margin: 11px;
+}
+
+.flight {
+  display: flex;
+  flex-direction: row;
+  padding: 10px;
+}
+
+.flight div {
+  display: flex;
+  flex-direction: row;
+  margin: 11px;
+}

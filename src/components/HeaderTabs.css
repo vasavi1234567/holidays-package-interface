@@ -1,0 +1,158 @@
+.header-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgb(226, 220, 220);
+}
+
+.header-left-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.logo {
+  color: rgb(3, 148, 141);
+}
+
+.logo span {
+  color: rgb(139, 183, 35);
+}
+
+.header-bars {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.header-bars-icon {
+  margin-top: 15px;
+  margin-left: 50px;
+}
+
+.header-bars p {
+  margin-top: 25px;
+  margin-left: 10px;
+}
+
+.header-right-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.table-image {
+  height: 4vh;
+  color: rgb(97, 97, 97) !important;
+}
+
+.icons-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 15px;
+  margin-top: 20px;
+}
+
+.filter-icon-top-count {
+  background-color: rgba(68, 182, 140, 0.925);
+  color: #fff;
+  border-radius: 50px;
+  position: relative;
+  height: 15px;
+  width: 35px;
+  left: 25px;
+  top: -52px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.location-icon-top-count {
+  background-color: rgba(81, 22, 175, 0.903);
+  color: #fff;
+  border-radius: 50px;
+  position: relative;
+  height: 15px;
+  width: 21px;
+  left: 25px;
+  top: -52px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.notifications-icon-top-count {
+  background-color: rgba(220, 93, 38, 0.932);
+  color: #fff;
+  border-radius: 50px;
+  position: relative;
+  height: 15px;
+  width: 25px;
+  left: 25px;
+  top: -52px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.filter-icon {
+  border: 2px solid rgb(68, 182, 140);
+  border-radius: 5px;
+  color: rgb(68, 182, 140);
+  padding: 5px 7px;
+  margin: 4px;
+}
+
+.location-icon {
+  border: 2px solid rgb(81, 22, 175);
+  border-radius: 5px;
+  color: rgb(81, 22, 175);
+  padding: 5px 7px;
+  margin: 4px;
+}
+
+.notifications-icon {
+  border: 2px solid rgb(220, 93, 38);
+  border-radius: 5px;
+  color: rgb(220, 93, 38);
+  padding: 5px 7px;
+  margin: 4px;
+}
+
+.filter-icon .filter {
+  height: 12px;
+}
+
+.profile-image {
+  border-radius: 50%;
+  height: 35px;
+  width: 35px;
+}
+
+.profile-container {
+  background-color: rgba(138, 138, 166, 0.159);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 10px;
+  padding: 24px 15px;
+  border-left: 2px solid rgba(97, 97, 97, 0.136);
+  border-right: 2px solid rgba(97, 97, 97, 0.136);
+}
+
+.profile-container img {
+  border: 2px solid rgb(97, 97, 97);
+}
+
+.profile-container p {
+  margin: 0 5px;
+  color: rgb(97, 97, 97);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.profile-container .icon {
+  color: rgb(97, 97, 97);
+}

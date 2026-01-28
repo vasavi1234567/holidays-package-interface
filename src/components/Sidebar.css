@@ -1,0 +1,98 @@
+.sidebar-section {
+  background-color: rgba(138, 138, 166, 0.082);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 15px;
+  border-right: 2px solid rgba(128, 128, 128, 0.163);
+}
+
+.sidebar-section .menu-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  margin-left: 10px;
+}
+
+.sidebar-section .menu-section .menu-section-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-section-items p {
+  margin-left: 8px;
+}
+
+.menu-section-items-nested {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.menu-section-items-in {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-section-items-in .icon {
+  margin-left: 60px;
+  margin-top: 6px;
+}
+
+.menu-section-items-filter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.menu-section-items-filter .leads-num {
+  margin-left: 20px;
+  background-color: rgba(68, 182, 140, 0.342);
+  border-radius: 20px;
+  color: rgba(51, 155, 117, 0.925);
+  font-weight: 500;
+  font-size: 15px;
+  padding: 0 8px;
+}
+
+.leads-icon {
+  margin-left: 85px;
+  margin-top: 6px;
+}
+
+.itineraries-icon {
+  margin-left: 55px;
+  margin-top: 6px;
+}
+
+.reports-icon {
+  margin-left: 70px;
+  margin-top: 6px;
+}
+
+.user-icon {
+  margin-left: 30px;
+  margin-top: 6px;
+}
+
+.master-icon {
+  margin-left: 13px;
+  margin-top: 6px;
+}
+
+.hrm-icon {
+  margin-left: 85px;
+  margin-top: 6px;
+}
+
+.suppliers-icon {
+  margin-left: 50px;
+  margin-top: 6px;
+}

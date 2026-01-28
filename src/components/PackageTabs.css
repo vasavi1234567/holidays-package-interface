@@ -1,0 +1,32 @@
+.packages-section {
+  background-color: rgba(138, 138, 166, 0.082);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 15px;
+  margin-left: 25px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(128, 128, 128, 0.268);
+  width: 80%;
+}
+
+.holidays-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.holidays-text button {
+  background-color: black;
+  color: #fff;
+  border-radius: 5px;
+  padding: 0 10px;
+  height: 5vh;
+  margin-right: 10px;
+}
+
+.holidays-text p {
+  font-weight: 500;
+}
